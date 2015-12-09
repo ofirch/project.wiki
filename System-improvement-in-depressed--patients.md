@@ -1,3 +1,3 @@
-Welcome to the project wiki!
+Welcome to the final project wiki!
 
-##http://jpg.co.il/view/56683807d9ad6.jpg/
+<figure><img src="http://srv1.jpg.co.il/7/56683807d9ad6.jpg" alt="image"></figure> 
