@@ -1,1 +1,0 @@
-##SharThoughts Arduino
