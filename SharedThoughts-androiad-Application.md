@@ -1,6 +1,6 @@
 ##SharedThoughts androiad Application
 
-##BlueTooth connection
+##connection to Device by Bluetooth connection
 
 <br> protected Void doInBackground(Void... devices) //while the progress dialog is shown,the connection is done in background</br>
           <br>  { </br>
@@ -26,4 +26,5 @@
                          <br>   {</br>
                           <br>      Toast.makeText(getApplicationContext(), "connect", Toast.LENGTH_LONG).show();</br>
                           <br>      firstTime.setText("first time");</br>
+                          <br>  }</br>
                           <br>  }</br>
