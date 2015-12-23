@@ -2,7 +2,8 @@
 
 ##connection to Device by Bluetooth connection
 ```java
- protected Void doInBackground(Void... devices) //while the progress dialog is shown,the connection is done in background
+//while the progress dialog is shown,the connection is done in background
+ protected Void doInBackground(Void... devices) 
   { 
       if ((btSocket == null || !isBtConnected)&& address!=null){
          try {
