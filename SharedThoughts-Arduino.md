@@ -57,7 +57,7 @@
 <br>      Serial.write('H');             //  Bluetooth  send  'H'</br>       
 <br>      }</br>
 <br>    }</br>
-<br>              }</br>
+<br>  }</br>
 <br></br>
 <br>void ledOn()   // tern led on for 1 sec</br> 
 <br>{</br>
