@@ -2,28 +2,28 @@
 
 ##BlueTooth connection
 
- protected Void doInBackground(Void... devices) //while the progress dialog is shown, the connection is done in background
-            {
-                if ((btSocket == null || !isBtConnected)&& address!=null){
-                    try {
-                        myBluetooth = BluetoothAdapter.getDefaultAdapter();//get the mobile bluetooth device
-                        BluetoothDevice dispositivo = myBluetooth.getRemoteDevice(address);//connects to the device's address and checks if it's available
-                        btSocket = dispositivo.createInsecureRfcommSocketToServiceRecord(myUUID);//create a RFCOMM (SPP) connectiond
-                        btSocket.connect();//start connection
-                        isBtConnected = true;
-                    }
-                    catch (IOException e) {
-                        isBtConnected = false;//if the try failed, you can check the exception here
-                    }
-                    runOnUiThread(new Runnable() {
-                        @Override
-                        public void run() {
-                            if( !isBtConnected) {
-                                Toast.makeText(getApplicationContext(), "connection failed", Toast.LENGTH_LONG).show();
-                                firstTime.setText("change Device");
-                            }
-                            else
-                            {
-                                Toast.makeText(getApplicationContext(), "connect", Toast.LENGTH_LONG).show();
-                                firstTime.setText("first time");
-                            }
+<br> protected Void doInBackground(Void... devices) //while the progress dialog is shown,the connection is done in background</br>
+          <br>  { </br>
+           <br>     if ((btSocket == null || !isBtConnected)&& address!=null){</br>
+              <br>      try {</br>
+               <br>         myBluetooth = BluetoothAdapter.getDefaultAdapter();//get the mobile bluetooth device</br>
+                <br>        BluetoothDevice dispositivo = myBluetooth.getRemoteDevice(address);//connects to the device's address and checks if it's available</br>
+                  <br>      btSocket = dispositivo.createInsecureRfcommSocketToServiceRecord(myUUID);//create a RFCOMM (SPP) connectiond</br>
+                   <br>     btSocket.connect();//start connection</br>
+                   <br>     isBtConnected = true;</br>
+                  <br>  }</br>
+                  <br>  catch (IOException e) {</br>
+                   <br>     isBtConnected = false;//if the try failed, you can check the exception here</br>
+                   <br> }</br>
+                   <br> runOnUiThread(new Runnable() {</br>
+                     <br>   @Override</br>
+                      <br>  public void run() {</br>
+                        <br>    if( !isBtConnected) {</br>
+                         <br>       Toast.makeText(getApplicationContext(), "connection failed", Toast.LENGTH_LONG).show();</br>
+                         <br>       firstTime.setText("change Device");</br>
+                         <br>   }</br>
+                         <br>   else</br>
+                         <br>   {</br>
+                          <br>      Toast.makeText(getApplicationContext(), "connect", Toast.LENGTH_LONG).show();</br>
+                          <br>      firstTime.setText("first time");</br>
+                          <br>  }</br>
