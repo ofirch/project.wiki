@@ -21,3 +21,49 @@
 ###resister 
  + connected to - pin   in button 
  + connected to digtal pin3 in Arduino
+
+
+##arduino code:
+
+void loop()
+{
+  buttonState = digitalRead(button);
+  if (buttonState == HIGH)// check if the pushbutton is pressed.
+    {
+      ledOn();
+      ledOff();
+      Serial.println("Send signal");
+      Serial.write('H');
+    }
+  while ( Serial.available() )      // if data is available to read
+  {
+    command = Serial.read();         // read it and store it in 'val'
+    if ( command == 'H' )              // if 'H' was received
+    {
+      ledOn();
+      ledOff();
+      Serial.println("Get signal");
+    }
+    if (buttonState == HIGH)// check if the pushbutton is pressed.
+    {
+      ledOn();
+      ledOff();
+      Serial.println("Send signal");
+      Serial.write('H');
+    }
+  }
+}
+
+void ledOn()
+{
+  analogWrite(led, 255);
+  delay(1000);
+}
+
+void ledOff()
+{
+  analogWrite(led, 0);
+  delay(1000);
+}
+
+
