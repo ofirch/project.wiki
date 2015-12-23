@@ -15,6 +15,7 @@
                   <br>  catch (IOException e) {</br>
                    <br>     isBtConnected = false;//if the try failed, you can check the exception here</br>
                    <br> }</br>
+                   <br> // update user interface - change button text and  show massge that application connect/disconnect to Device</br>
                    <br> runOnUiThread(new Runnable() {</br>
                      <br>   @Override</br>
                       <br>  public void run() {</br>
