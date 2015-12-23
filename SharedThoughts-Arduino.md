@@ -43,12 +43,11 @@
 <br>  {</br>
 <br>    command = Serial.read();         //  command  read from Bluetooth  </br>
 <br>    if ( command == 'H' )              // if 'H' was received</br>
-<br>      {</br>
-<br>      ledOn();</br>
+      <br>{</br>
+      <br>ledOn();</br>
 <br>      ledOff();</br>
 <br>      Serial.println("Get signal");   // print to screen in Arduino software command line</br>
 <br>      }</br>
-<br></br>
 <br>    if (buttonState == HIGH)     // check if the pushbutton is pressed.</br>
 <br>      {</br>
 <br>      ledOn();</br>
