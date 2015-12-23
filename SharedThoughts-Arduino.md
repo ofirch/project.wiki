@@ -1,6 +1,6 @@
 ##SharedThoughts Arduino
 
-<figure><img src="http://tinypic.com/view.php?pic=2ak0acx&s=9" alt="image"></figure> 
+<figure><img src="http://i64.tinypic.com/2ak0acx.jpg" alt="image"></figure> 
 
  Arduino, Bluetooth, resister  ,button ,  led :
    
