@@ -23,7 +23,7 @@
                   public void run() {
                    if( !isBtConnected) {
                          Toast.makeText(getApplicationContext(), "connection failed", Toast.LENGTH_LONG).show();
-                         firstTime.setText("change Device");</br>
+                         firstTime.setText("change Device");//connection failed , by press first time button user can select anther Device
                     }
                     else
                      {
@@ -50,4 +50,32 @@
             catch (IOException e)
             {
             }
+```
+
+##first enter to application, the user select Device and save Device mac address in application, from the next enter the application will connected automaticly to Device 
+```java
+// Call Back method  to get the Message form other Activity    override the method
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        // check if the request code is same as what is passed  here it is 2
+        if (requestCode == 2) {
+            address = data.getStringExtra("ADDRES");// user select Device -get address from anther screen  
+            if (address != null && !isBtConnected)
+            {
+                new ConnectBT().execute(); // call tread to connect blueTooth device by mac address
+                try {
+                    editor.putString(Utils.adress, address); // save mac address in application
+                    editor.apply();                          // save mac address in application
+                }
+                catch (NullPointerException e)
+                {
+                }
+
+            }
+
+        }
+
+    }
+
 ```
