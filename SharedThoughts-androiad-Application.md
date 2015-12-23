@@ -30,8 +30,10 @@
                           <br>  }</br>
                           <br>  }</br>
 
+
 ##listen to Device and wait for signal
-          <br>         try {</br>
+
+          <br>         try {        </br>
             <br>           while(isBtConnected) // while connecting to Device</br>
               <br>             if( btSocket.getInputStream().read()=='H') // if get signal H {</br>
  <br>  //update user interface - show message that get signal from Device </br>
