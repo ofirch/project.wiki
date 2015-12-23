@@ -1,6 +1,6 @@
 ##SharedThoughts Arduino
 
- ## Arduino, Bluetooth, register ,button ,  led :
+ ##Arduino, Bluetooth, register ,button ,  led :
    
 ###led 
   + pin connected to digtal pin7 in Arduino
@@ -14,10 +14,10 @@
 
 
 
-#button 
+###button 
  + pin connected to digtal pin3 in Arduino 
  - pin connected to  GND  in Arduino 
 
-#resister 
+###resister 
  connected to - pin   in button 
  connected to digtal pin3 in Arduino
