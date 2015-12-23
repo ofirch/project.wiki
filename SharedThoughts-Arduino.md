@@ -42,13 +42,6 @@
 <br> void loop()                 // while Arduino work</br>
 <br> {</br>
 <br>  buttonState = digitalRead(button);        // </br>
-<br>  if (buttonState == HIGH)// check if the pushbutton is pressed.</br>
-<br>    {</br>
-<br>     ledOn();</br>
-<br>      ledOff();</br>
-<br>      Serial.println("Send signal");</br>
-<br>      Serial.write('H');</br>
-<br>    }</br>
 <br></br>
 <br>  while ( Serial.available() )      // if data is available to read form Bluetooth</br>
 <br>  {</br>
