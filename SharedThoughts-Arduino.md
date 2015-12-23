@@ -29,37 +29,34 @@
 <br>#define button 3             // connect to 3 pin in arduino</br>
 <br>int buttonState = 0;          // button state(on or off)</br>
 <br></br>
-<br></br>
-<br></br>
 <br>void setup()</br>
 <br>{</br>
-
 <br> Serial.begin(9600);        // 9600 bps </br>
 <br> pinMode(led, OUTPUT);     // define that led is output pin from Arduino</br>
 <br> pinMode(button, INPUT);   // define that button is input pin from Arduino</br>
 <br> }</br>
 <br></br>
 <br> void loop()                 // while Arduino work</br>
-<br> {</br>
+<br>{</br>
 <br>  buttonState = digitalRead(button);        //if button press buttonState=high else buttonState=low </br>
 <br></br>
 <br>  while ( Serial.available() )      // if data is available to read form Bluetooth</br>
 <br>  {</br>
 <br>    command = Serial.read();         //  command  read from Bluetooth  </br>
 <br>    if ( command == 'H' )              // if 'H' was received</br>
-<br>    {</br>
+<br>      {</br>
 <br>      ledOn();</br>
 <br>      ledOff();</br>
 <br>      Serial.println("Get signal");   // print to screen in Arduino software command line</br>
-<br>    }</br>
+<br>      }</br>
 <br></br>
 <br>    if (buttonState == HIGH)     // check if the pushbutton is pressed.</br>
-<br>    {</br>
+<br>      {</br>
 <br>      ledOn();</br>
 <br>      ledOff();</br>
 <br>      Serial.println("Send signal"); // print to screen in Arduino software command line</br>
 <br>      Serial.write('H');             //  Bluetooth  send  'H'</br>       
-<br>    }</br>
+<br>      }</br>
 <br>  }</br>
 <br>}</br>
 <br></br>
