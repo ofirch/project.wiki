@@ -7,7 +7,8 @@
       if ((btSocket == null || !isBtConnected)&& address!=null){
          try {
             myBluetooth = BluetoothAdapter.getDefaultAdapter();//get the mobile bluetooth device
-            BluetoothDevice dispositivo = myBluetooth.getRemoteDevice(address);//connects to the device's address and checks if it's available
+            //connects to the device's address and checks if it's available
+            BluetoothDevice dispositivo = myBluetooth.getRemoteDevice(address);
             btSocket = dispositivo.createInsecureRfcommSocketToServiceRecord(myUUID);//create a RFCOMM (SPP) connectiond
             btSocket.connect();//start connection
             isBtConnected = true;
