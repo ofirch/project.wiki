@@ -33,18 +33,17 @@
 
 ##listen to Device and wait for signal
 
-          <br>         try {        </br>
-            <br>           while(isBtConnected) // while connecting to Device</br>
-              <br>             if( btSocket.getInputStream().read()=='H') // if get signal H {</br>
- <br>  //update user interface - show message that get signal from Device </br>
-                <br>               runOnUiThread(new Runnable() {</br>
-                   <br>                @Override</br>
-                        <br>           public void run() {</br>
-                        <br>               Toast.makeText(getApplicationContext(), "get signal", Toast.LENGTH_LONG).show();</br>
-                  <br>                 }</br>
-                      <br>         });</br>
-                     <br>      }</br>
-                <br>   }</br>
-                 <br>  catch (IOException e)</br>
-                 <br>  {</br>
-                 <br>  }</br>
+                  try {       
+                       while(isBtConnected) // while connecting to Device
+                        if( btSocket.getInputStream().read()=='H') // if get signal H {
+                             runOnUiThread(new Runnable() {   //update user interface - show message that get signal from Device 
+                                 @Override</br>
+                                 public void run() {
+                                       Toast.makeText(getApplicationContext(), "get signal", Toast.LENGTH_LONG).show();
+                                 }
+                             });
+                          }
+                   }
+                   catch (IOException e)
+                   {
+                  }
