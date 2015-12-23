@@ -15,8 +15,8 @@
 
 
 ###button 
- + pin connected to digtal pin3 in Arduino 
- - pin connected to  GND  in Arduino 
+ ++ pin connected to digtal pin3 in Arduino 
+ -- pin connected to  GND  in Arduino 
 
 ###resister 
  connected to - pin   in button 
