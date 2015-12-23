@@ -2,11 +2,11 @@
 
  ## Arduino, Bluetooth, register ,button ,  led :
    
-#led 
+###led 
   + pin connected to digtal pin7 in Arduino
   - pin connected to  GND  in Arduino.
 
-#Bluetooth    
+###Bluetooth    
  RXD  pin to TX in arduino
  TXD  pin to RX in arduino
  vcc to 3.3v in arduino
