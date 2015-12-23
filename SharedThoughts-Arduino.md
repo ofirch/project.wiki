@@ -39,7 +39,6 @@
 <br> void loop()                 // while Arduino work</br>
 <br>{</br>
 <br>  buttonState = digitalRead(button);        //if button press buttonState=high else buttonState=low </br>
-<br></br>
 <br>  while ( Serial.available() )      // if data is available to read form Bluetooth</br>
 <br>  {</br>
 <br>    command = Serial.read();         //  command  read from Bluetooth  </br>
