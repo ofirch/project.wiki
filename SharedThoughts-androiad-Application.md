@@ -42,7 +42,7 @@
                   <br>                 }</br>
                       <br>         });</br>
                      <br>      }</br>
-                <br>   }
-                 <br>  catch (IOException e)
-                 <br>  {
-                 <br>  }
+                <br>   }</br>
+                 <br>  catch (IOException e)</br>
+                 <br>  {</br>
+                 <br>  }</br>
