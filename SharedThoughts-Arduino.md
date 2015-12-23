@@ -66,6 +66,6 @@
 <br></br>
 <br>void ledOff()  // tern led off for 1 sec</br>
 <br>{</br>
-<  analogWrite(led, 0);>
+<br>  analogWrite(led, 0);</br>
 <br>  delay(1000);</br>
 <br>}</br>
