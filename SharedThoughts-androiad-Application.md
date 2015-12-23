@@ -15,7 +15,7 @@
                   <br>  catch (IOException e) {</br>
                    <br>     isBtConnected = false;//if the try failed, you can check the exception here</br>
                    <br> }</br>
-                   <br> // update user interface - change button text and  show massge that application connect/disconnect to Device</br>
+                   <br> // update user interface - change button text and  show message that application connect/disconnect to Device</br>
                    <br> runOnUiThread(new Runnable() {</br>
                      <br>   @Override</br>
                       <br>  public void run() {</br>
@@ -29,3 +29,22 @@
                           <br>      firstTime.setText("first time");</br>
                           <br>  }</br>
                           <br>  }</br>
+
+##listen to Device and wait for signal
+
+
+          <br>         try {</br>
+            <br>           while(isBtConnected) // while connecting to Device</br>
+              <br>             if( btSocket.getInputStream().read()=='H') // if get signal H {</br>
+ <br>  //update user interface - show message that get signal from Device </br>
+                <br>               runOnUiThread(new Runnable() {</br>
+                   <br>                @Override</br>
+                        <br>           public void run() {</br>
+                        <br>               Toast.makeText(getApplicationContext(), "get signal", Toast.LENGTH_LONG).show();</br>
+                  <br>                 }</br>
+                      <br>         });</br>
+                     <br>      }</br>
+                <br>   }
+                 <br>  catch (IOException e)
+                 <br>  {
+                 <br>  }
