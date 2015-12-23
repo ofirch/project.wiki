@@ -33,6 +33,8 @@
      }
 
 ```
+
+<figure><img src="http://i.imgur.com/vtMldHn.jpg" alt="image" width="400"></figure> 
 ##listen to Device and wait for signal
 ```java
      try {       
@@ -76,3 +78,4 @@
     }
 
 ```
+<figure><img src="http://i.imgur.com/GYwX3cL.png" alt="image" width="400"></figure> 
