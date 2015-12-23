@@ -1,4 +1,4 @@
-``##SharedThoughts Arduino
+##SharedThoughts Arduino
 
  Arduino, Bluetooth, resister  ,button ,  led :
    
@@ -43,8 +43,8 @@
 <br>  {</br>
 <br>    command = Serial.read();         //  command  read from Bluetooth  </br>
 <br>    if ( command == 'H' )              // if 'H' was received</br>
-      <br>{</br>
-      <br>ledOn();</br>
+<br>{</br>
+<br>ledOn();</br>
 <br>      ledOff();</br>
 <br>      Serial.println("Get signal");   // print to screen in Arduino software command line</br>
 <br>      }</br>
@@ -66,6 +66,6 @@
 <br></br>
 <br>void ledOff()  // tern led off for 1 sec</br>
 <br>{</br>
-<br>  analogWrite(led, 0);</br>
+<  analogWrite(led, 0);>
 <br>  delay(1000);</br>
 <br>}</br>
