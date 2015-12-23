@@ -3,8 +3,8 @@
  Arduino, Bluetooth, resister  ,button ,  led :
    
 ###led 
-  + pin connected to digtal pin7 in Arduino
-  - pin connected to  GND  in Arduino.
+  + plus pin connected to digtal pin7 in Arduino
+  - minus pin connected to  GND  in Arduino.
 
 ###Bluetooth    
  RXD  pin to TX in arduino
@@ -15,9 +15,9 @@
 
 
 ###button 
- ++ pin connected to digtal pin3 in Arduino 
- -- pin connected to  GND  in Arduino 
+ + plus pin connected to digtal pin3 in Arduino 
+ - minus pin connected to  GND  in Arduino 
 
 ###resister 
- connected to - pin   in button 
- connected to digtal pin3 in Arduino
+ + connected to - pin   in button 
+ + connected to digtal pin3 in Arduino
