@@ -7,10 +7,10 @@
   - minus pin connected to  GND  in Arduino.
 
 ###Bluetooth    
- RXD  pin to TX in arduino
- TXD  pin to RX in arduino
- vcc to 3.3v in arduino
- GND to GND in arduino 
+ + RXD  pin to TX in arduino
+ + TXD  pin to RX in arduino
+ + vcc to 3.3v in arduino
+ + GND to GND in arduino 
 
 
 
