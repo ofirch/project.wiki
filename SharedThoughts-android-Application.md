@@ -1,4 +1,4 @@
-##SharedThoughts androiad Application
+##SharedThoughts android Application
 
 ##connection to Device by Bluetooth connection
 ```java
