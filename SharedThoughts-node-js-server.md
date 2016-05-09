@@ -47,4 +47,50 @@ router.post('/register',jsonParser,function (req,res) {
 });
 
 
+var userExiest= function (callback,json) {
+    mongoClient.connect("mongodb://localhost:27017/users", function (err, db) {
+        if (err) {
+            callback(null);
+        }
+        var collection = db.collection('users');
+        collection.find({"email": json.email}).toArray(function (err, items) {
+            try {
+                if (err) {
+                    console.log("error serch user");
+                    callback(null);
+                }
+                else if (items.length) {
+                    var userId = JSON.stringify(items[0]);
+                    var data = JSON.parse(userId);
+                    callback(data);
+                }
+                else {
+                    var str="{\"response\":\"userNotFound\"}";
+                    var userResponse=JSON.parse(str);
+                    callback(userResponse);
+                }
+            } catch (ex) {
+                callback(null);
+            }
+            db.close();
+
+        });
+    });
+}
+
+
+
+var insertUser= function (json) {
+    mongoClient.connect("mongodb://localhost:27017/users", function (err, db) {
+        if (err) {
+            callback(null);
+        }
+        var collection = db.collection('users');
+        collection.insert(json);
+
+
+        db.close();
+    });
+}
+
 ```
