@@ -53,7 +53,7 @@ var userExiest= function (callback,json) {
             callback(null);
         }
         var collection = db.collection('users');
-        collection.find({"email": json.email}).toArray(function (err, items) {
+        collection.find($end{"email": json.email},{"password": json.password}).toArray(function (err, items) {
             try {
                 if (err) {
                     console.log("error serch user");
