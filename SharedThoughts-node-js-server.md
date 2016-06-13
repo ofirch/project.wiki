@@ -1,5 +1,6 @@
 ##node js server
 
+##open shift server host - http://sharedthoughts-sharedthoughts.rhcloud.com
 register:
 
 ```JavaScript
